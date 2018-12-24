@@ -1,0 +1,59 @@
+# Enrivonment variables
+
+## order-service
+```shell
+DB_USER=root
+DB_PASS=123
+DB_DATABASE=audit-products
+DB_HOST=127.0.0.1
+DB_DIALECT=mysql
+
+API_LIMIT=50
+API_PORT=3000
+API_VERSION=v1
+
+JWT_ISSUER='Nam Vo'
+JWT_SUBJECT=vhnam2504@gmail.com
+JWT_AUDIENCE=vhnam.github.io
+JWT_EXPIRES_IN=90000
+JWT_ALGORITHM=RS256
+```
+
+## product-service
+```shell
+DB_USER=root
+DB_PASS=123
+DB_DATABASE=audit-products
+DB_HOST=127.0.0.1
+DB_DIALECT=mysql
+
+API_LIMIT=50
+API_PORT=3000
+API_VERSION=v1
+
+JWT_ISSUER='Nam Vo'
+JWT_SUBJECT=vhnam2504@gmail.com
+JWT_AUDIENCE=vhnam.github.io
+JWT_EXPIRES_IN=90000
+JWT_ALGORITHM=RS256
+```
+
+## user-service
+```shell
+DB_USER=root
+DB_PASS=123
+DB_DATABASE=audit-users
+DB_HOST=127.0.0.1
+DB_DIALECT=mysql
+DB_SALT=10
+
+API_LIMIT=50
+API_PORT=3001
+API_VERSION=v1
+
+JWT_ISSUER='Nam Vo'
+JWT_SUBJECT=vhnam2504@gmail.com
+JWT_AUDIENCE=vhnam.github.io
+JWT_EXPIRES_IN=90000
+JWT_ALGORITHM=RS256
+```
